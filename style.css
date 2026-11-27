@@ -82,10 +82,16 @@ main { padding-top: 32px; padding-bottom: 80px; display: flex; flex-direction: c
 .photo {
   flex: 1 1 320px; max-width: 400px; aspect-ratio: 4 / 5;
   border-radius: 24px; overflow: hidden;
-  background: #E4E8EF; border: 2px dashed #98A2B3;
+  background: #E4E8EF; border: none;
   display: flex; align-items: center; justify-content: center; color: var(--muted);
 }
-.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: 65% 30%;   /* จุดที่จะโฟกัส: แนวนอน แนวตั้ง */
+  transform: scale(2);      /* ระดับการซูม */
+  transform-origin: 65% 30%;  /* ซูมเข้าหาจุดนี้ */
+}
+
 .hero-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
 .hero-text h1 { font-size: 56px; line-height: 1.1; letter-spacing: -0.5px; }
 .hero-text p { font-size: 20px; color: var(--muted); }
