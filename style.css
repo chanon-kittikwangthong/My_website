@@ -109,7 +109,14 @@ main { padding-top: 32px; padding-bottom: 80px; display: flex; flex-direction: c
 .card-dark .date { color: #B9C3D4; }
 .card-dark p { color: #D0D8E6; }
 .card h3 { font-size: 17px; font-weight: 600; font-family: inherit; }
-
+.job-row {
+  display: flex;
+  justify-content: space-between;  /* ชื่อชิดซ้าย ปีชิดขวา */
+  align-items: baseline;
+  margin-top: 16px;
+}
+.company { color: #1d4ed8; font-weight: 600; }
+.year    { color: #6b7280; }
 /* ===== กล่องชวนคลิก ===== */
 .cta { border-radius: 20px; padding: 32px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; }
 .cta h2 { font-size: 24px; font-weight: 600; }
